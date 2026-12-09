@@ -60,8 +60,8 @@ export default function Home() {
   return (
     <div className="overflow-x-hidden">
       <Hero />
-      <Services />
       <Products />
+      <Services />
       <FAQ />
       <Contact />
     </div>
